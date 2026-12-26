@@ -1,0 +1,9 @@
+{
+  "geode": "6.2.0",
+  "gd": { "win": "2.2091", "android": "2.2091" },
+  "id": "maker.autodeco_pro",
+  "name": "AutoDeco Pro",
+  "version": "v1.0.0",
+  "developer": "maker",
+  "description": "Layout generator and themed auto decoration for the editor."
+}
