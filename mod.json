@@ -1,6 +1,6 @@
 {
   "geode": "6.2.0",
-  "gd": { "win": "2.2091", "android": "2.2091" },
+  "gd": { "mac": "2.2091", "win": "2.2091", "android": "2.2091" },
   "id": "maker.autodeco_pro",
   "name": "AutoDeco Pro",
   "version": "v1.0.0",
